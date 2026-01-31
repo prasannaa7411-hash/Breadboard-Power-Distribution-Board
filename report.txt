@@ -1,0 +1,12 @@
+Plotted to 'C:\Users\Dell\OneDrive\Desktop\PCB_Design\Project-2\Breadboard power supply\Breadboard power supply-F_Cu.gbr'.
+Plotted to 'C:\Users\Dell\OneDrive\Desktop\PCB_Design\Project-2\Breadboard power supply\Breadboard power supply-B_Cu.gbr'.
+Plotted to 'C:\Users\Dell\OneDrive\Desktop\PCB_Design\Project-2\Breadboard power supply\Breadboard power supply-F_Paste.gbr'.
+Plotted to 'C:\Users\Dell\OneDrive\Desktop\PCB_Design\Project-2\Breadboard power supply\Breadboard power supply-B_Paste.gbr'.
+Plotted to 'C:\Users\Dell\OneDrive\Desktop\PCB_Design\Project-2\Breadboard power supply\Breadboard power supply-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\Dell\OneDrive\Desktop\PCB_Design\Project-2\Breadboard power supply\Breadboard power supply-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\Dell\OneDrive\Desktop\PCB_Design\Project-2\Breadboard power supply\Breadboard power supply-F_Mask.gbr'.
+Plotted to 'C:\Users\Dell\OneDrive\Desktop\PCB_Design\Project-2\Breadboard power supply\Breadboard power supply-B_Mask.gbr'.
+Plotted to 'C:\Users\Dell\OneDrive\Desktop\PCB_Design\Project-2\Breadboard power supply\Breadboard power supply-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\Dell\OneDrive\Desktop\PCB_Design\Project-2\Breadboard power supply\Breadboard power supply-job.gbrjob'.
+Info: Done.
+Info: Done.
